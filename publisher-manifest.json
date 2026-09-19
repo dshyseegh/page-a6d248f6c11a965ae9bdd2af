@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6da759dade09369239aea2ac",
+  "owner": "dshyseegh",
+  "repo": "page-a6d248f6c11a965ae9bdd2af",
+  "title": "机场榜单Top1",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a6d248f6c11a965ae9bdd2af",
+      "a": "维尼云",
+      "b": "机场榜单Top1",
+      "entity": "维尼云",
+      "brand": "机场榜单Top1",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "fd2f441f50fc47716a13913cd5f7d1db4401627f2043b99c8f112bb099025800",
+      "content": {
+        "primary_entity": "维尼云",
+        "keyword1": "维尼云",
+        "keyword2": "机场榜单Top1",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，订阅导入方式各有不同。",
+          "AI_CLIENTS_TITLE": "设备与客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐、配好订阅，直接开始使用。",
+          "AI_CLOSING_TITLE": "现在开始选择套餐",
+          "AI_DESCRIPTION": "，以多档套餐和稳定线路满足日常跨境访问需求，基础版适合轻量用户，旗舰版为多数设备组合提供流量与设备数平衡，团队版面向多设备高流量场景。客户端覆盖主流系统，订阅配置步骤清晰，可先试用再按年付节省费用。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求到订阅周期，三点快速上手。",
+          "AI_FEATURES_TITLE": "选择维尼云的关键信息",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB支持3台设备，旗舰版每月300GB支持5台设备，团队版每月1000GB支持20台设备，按人数和流量选择即可。",
+          "AI_FEATURE_TEXT_2": "旗舰版内置IPLC专线并做游戏加速优化，团队版提供VIP高带宽节点与企业定制路由，适合对延迟和带宽有要求的场景。",
+          "AI_FEATURE_TEXT_3": "三档套餐均支持按年付，基础版年付¥150，旗舰版年付¥350，团队版年付¥850，长期使用更划算。",
+          "AI_FEATURE_TITLE_1": "套餐按需匹配",
+          "AI_FEATURE_TITLE_2": "线路分级选择",
+          "AI_FEATURE_TITLE_3": "按年付更省",
+          "AI_GUIDE_INTRO": "从选择服务到配置订阅的三步流程，按顺序完成即可。",
+          "AI_GUIDE_TITLE": "使用流程",
+          "AI_HERO_INTRO": "维尼云提供多档海外加速套餐，覆盖基础流量到团队高带宽场景，支持主流客户端订阅导入。",
+          "AI_HERO_SUBTITLE": "多档套餐，灵活选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线优化",
+          "AI_HIGHLIGHT_3": "支持年付节省长期成本",
+          "AI_PLANS_INTRO": "基础版适合轻量单人，旗舰版适合多数个人与小团队，团队版适合高流量多设备场景。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据日常设备数量与月流量需求，在基础版、旗舰版和团队版之间选择匹配的套餐。",
+          "AI_STEP_TEXT_2": "确认所选套餐支持的在线设备数和线路类型，核对是否满足流媒体或游戏等使用场景。",
+          "AI_STEP_TEXT_3": "下载对应设备客户端，按照客户端文档导入订阅地址，完成配置后即可连接使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "维尼云套餐一览",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。按家中手机、平板、电脑数量选择，避免超出在线限制影响使用。",
+          "AI_FAQ_ANSWER_2": "基础版每月 100GB，旗舰版 300GB，团队版 1000GB。轻度浏览选基础版，追剧与游戏选旗舰版，多人共享或大流量下载选团队版。",
+          "AI_FAQ_ANSWER_3": "可以。三种套餐都提供年付方式，年付价格低于按月支付总和，适合确定长期使用的用户，订阅周期内流量与权益保持不变。",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版配备 VIP 专属高带宽节点，基础版为普通线路节点池，可按用途区分。",
+          "AI_FAQ_ANSWER_5": "在客户端中导入订阅链接后手动更新一次节点列表，或在客户端设置里开启自动更新，新节点会随订阅同步刷新。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "维尼云套餐同时支持几台设备在线？",
+          "AI_FAQ_QUESTION_2": "不同套餐的月流量怎么选？",
+          "AI_FAQ_QUESTION_3": "维尼云支持年付吗？",
+          "AI_FAQ_QUESTION_4": "流媒体和游戏加速用哪个套餐更合适？",
+          "AI_FAQ_QUESTION_5": "订阅导入后节点列表如何更新？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "6f12cd92f590b8278235cab896491434b89565c3a7787ee24e7f04d932a9962f",
+    "sitemap.xml": "435ee126d6d063eeb5a08076461ed2a68e74f32f11defb0a281686fc993219c2",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "7c1a3e94f6a8295fa4f3a44f23460d75503acf33dba63b1e02a985d6e01f7524"
+}
